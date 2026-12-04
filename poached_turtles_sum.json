@@ -1,0 +1,47 @@
+{
+   "schema": 
+   {
+       "$schema": "http://json-schema.org/draft-04/schema#",
+       "title": "Meeting with informer (poachedturtlessum)",
+     
+       "type": "object",
+       "required": ["species", "poachedturtlessum_mortality_age", "poachedturtlessum_sum"],
+
+       "properties": 
+       {
+            "species": {
+                "type": "string",
+                "title": "Species",
+                 "enum": {{enum___species___values}},
+               "enumNames": {{enum___species___names}}  
+            },   
+            "poachedturtlessum_mortality_age": {
+                "type": "string",
+                "title": "Age",
+                 "enum": {{enum___mortality_age___values}},
+               "enumNames": {{enum___mortality_age____names}}  
+            },              
+            "poachedturtlessum_sum":{
+                "type": "number",
+                "title": "Sum",
+                "minimum": 0
+
+            }
+
+       }
+   },
+ "definition": [
+    {
+        "key":    "species",
+        "htmlClass": "col-lg-6"
+    }, 
+    {
+        "key":    "poachedturtlessum_mortality_age",
+        "htmlClass": "col-lg-6"
+    }, 
+    {
+        "key": "poachedturtlessum_sum",
+        "htmlClass": "col-lg-12"
+    }
+ ]
+}

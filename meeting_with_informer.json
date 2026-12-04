@@ -1,0 +1,45 @@
+{
+   "schema": 
+   {
+       "$schema": "http://json-schema.org/draft-04/schema#",
+       "title": "Meeting with informer (meetingwithinformer)",
+     
+       "type": "object",
+       "required": ["meetingwithinformer_id", "area"],
+
+       "properties": 
+       {
+            "meetingwithinformer_id": {
+                "type": "string",
+                "title": "Informer ID",
+                 "enum": {{enum___informer_id___values}},
+               "enumNames": {{enum___informer_id___names}}   
+            },   
+            "area": {
+                "type": "string",
+                "title": "Area Name",
+                 "enum": {{enum___area___values}},
+               "enumNames": {{enum___area___names}}   
+            },              
+            "meetingwithinformer_comments":{
+                "type": "string",
+                "title": "Comments"
+            }
+
+       }
+   },
+ "definition": [
+    {
+        "key":    "meetingwithinformer_id",
+        "htmlClass": "col-lg-6"
+    }, 
+    {
+        "key":    "area",
+        "htmlClass": "col-lg-6"
+    }, 
+    {
+        "key": "meetingwithinformer_comments",
+        "htmlClass": "col-lg-12"
+    }
+ ]
+}

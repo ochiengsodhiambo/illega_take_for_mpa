@@ -1,0 +1,203 @@
+
+
+{
+  "json": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "additionalProperties": false,
+    "properties": {
+      "patrol_team": {
+        "deprecated": false,
+        "description": "",
+        "title": "Employees",
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "anyOf": [
+            {
+              "$ref": "https://kilificonnect.pamdas.org/api/v2.0/schemas/subjects.json?subject_group=d3b03841-b115-41eb-b863-e213f1610f02"
+            }
+          ]
+        }
+      },
+      "leader": {
+        "deprecated": false,
+        "description": "",
+        "title": "Leader",
+        "type": "string",
+        "anyOf": [
+          {
+            "$ref": "https://kilificonnect.pamdas.org/api/v2.0/schemas/subjects.json?subject_group=d3b03841-b115-41eb-b863-e213f1610f02"
+          }
+        ]
+      },
+      "stationsector": {
+        "deprecated": false,
+        "description": "",
+        "title": "Station/sector",
+        "type": "string",
+        "anyOf": [
+          {
+            "$ref": "https://kilificonnect.pamdas.org/api/v2.0/schemas/choices.json?field=Sector"
+          }
+        ]
+      },
+      "team": {
+        "deprecated": false,
+        "description": "",
+        "title": "Team",
+        "type": "string",
+        "anyOf": [
+          {
+            "$ref": "https://kilificonnect.pamdas.org/api/v2.0/schemas/choices.json?field=team"
+          }
+        ]
+      },
+      "mandate": {
+        "deprecated": false,
+        "description": "",
+        "title": "Mandate",
+        "type": "string",
+        "anyOf": [
+          {
+            "$ref": "https://kilificonnect.pamdas.org/api/v2.0/schemas/choices.json?field=mandate"
+          }
+        ]
+      }
+    },
+    "required": [
+      "patrol_team",
+      "leader",
+      "stationsector",
+      "team",
+      "mandate"
+    ],
+    "type": "object"
+  },
+  "ui": {
+    "fields": {
+      "patrol_team": {
+        "choices": {
+          "eventTypeCategories": [],
+          "existingChoiceList": [],
+          "featureCategories": [],
+          "myDataType": "SUBJECTS_FROM_SUBJECT_GROUP",
+          "subjectGroups": [
+            "d3b03841-b115-41eb-b863-e213f1610f02"
+          ],
+          "subjectSubtypes": [],
+          "type": "MY_DATA"
+        },
+        "inputType": "DROPDOWN",
+        "placeholder": "",
+        "type": "CHOICE_LIST",
+        "parent": "section-1"
+      },
+      "leader": {
+        "choices": {
+          "eventTypeCategories": [],
+          "existingChoiceList": [
+            "yesno"
+          ],
+          "featureCategories": [],
+          "myDataType": "SUBJECTS_FROM_SUBJECT_GROUP",
+          "subjectGroups": [
+            "d3b03841-b115-41eb-b863-e213f1610f02"
+          ],
+          "subjectSubtypes": [],
+          "type": "MY_DATA"
+        },
+        "inputType": "DROPDOWN",
+        "placeholder": "",
+        "type": "CHOICE_LIST",
+        "parent": "section-1"
+      },
+      "stationsector": {
+        "choices": {
+          "eventTypeCategories": [],
+          "existingChoiceList": [
+            "Sector"
+          ],
+          "featureCategories": [],
+          "myDataType": "SUBJECTS_FROM_SUBJECT_GROUP",
+          "subjectGroups": [],
+          "subjectSubtypes": [],
+          "type": "EXISTING_CHOICE_LIST"
+        },
+        "inputType": "DROPDOWN",
+        "placeholder": "",
+        "type": "CHOICE_LIST",
+        "parent": "section-1"
+      },
+      "team": {
+        "choices": {
+          "eventTypeCategories": [],
+          "existingChoiceList": [
+            "team"
+          ],
+          "featureCategories": [],
+          "myDataType": "SUBJECTS_FROM_SUBJECT_GROUP",
+          "subjectGroups": [],
+          "subjectSubtypes": [],
+          "type": "EXISTING_CHOICE_LIST"
+        },
+        "inputType": "DROPDOWN",
+        "placeholder": "",
+        "type": "CHOICE_LIST",
+        "parent": "section-1"
+      },
+      "mandate": {
+        "choices": {
+          "eventTypeCategories": [],
+          "existingChoiceList": [
+            "mandate"
+          ],
+          "featureCategories": [],
+          "myDataType": "SUBJECTS_FROM_SUBJECT_GROUP",
+          "subjectGroups": [],
+          "subjectSubtypes": [],
+          "type": "EXISTING_CHOICE_LIST"
+        },
+        "inputType": "DROPDOWN",
+        "placeholder": "",
+        "type": "CHOICE_LIST",
+        "parent": "section-1"
+      }
+    },
+    "headers": {},
+    "order": [
+      "section-1"
+    ],
+    "sections": {
+      "section-1": {
+        "columns": 1,
+        "isActive": true,
+        "label": "",
+        "leftColumn": [
+          {
+            "name": "stationsector",
+            "type": "field"
+          },
+          {
+            "name": "team",
+            "type": "field"
+          },
+          {
+            "name": "mandate",
+            "type": "field"
+          },
+          {
+            "name": "patrol_team",
+            "type": "field"
+          },
+          {
+            "name": "leader",
+            "type": "field"
+          }
+        ],
+        "rightColumn": []
+      }
+    }
+  }
+}
+
